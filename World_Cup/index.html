@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="website icon" type="png" href="images/Red_card.png.png">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <title>Red card</title>
+</head>
+
+<body>
+
+  <!-- relod bage -->
+   <div class="loading" id="loading">
+    <div class="containner">
+      <div class="loader"></div> 
+    </div>
+   </div>
+  <!-- button Up page -->
+  <div id="uppage"><i class="fas fa-angle-double-up fa-2x"></i></div>
+  <!-- End button Up page -->
+
+
+  <!-- navBar -->
+  <div class="navbar">
+    <div class="containner">
+      <ul class="main-nav">
+        <li><a id="Champions_League">Champions League</a></li>
+        <li><a id="La_Liga">La Liga</a></li>
+        <li><a id="Premier_League">Premier League</a></li>
+        <li><a id="World_Cup">World Cup</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Start Landing -->
+  <div class="Landing">
+    <div class="containner">
+    </div>
+  </div>
+  <div class="image_champion"></div>  
+  <div class="name_champion"></div>
+
+
+<!-- Table & Standings | LaLiga League 2024/25 -->
+<div class="groub">
+  <div class="containner">
+
+    <!-- Title -->
+    <div class="col-12 rounded-4 shadow border-0 maincolor mb-5 py-1 border">
+      <b class="text-white m-3 d-block" style="font-size: 22px;">
+        Table & Standings | Fifa World Cup 2022
+      </b>
+    </div>
+
+    <!-- Group -->
+    <div class="row mb-4" id="result_Empty">
+      <div class="col-6">
+
+        <!-- Group Header -->
+        <div class="col-12 rounded-4 rounded-bottom-0 shadow maincolor py-1 border">
+          <b class="text-white m-2 d-block" style="font-size: 15px;">
+            Group A
+          </b>
+        </div>
+
+        <!-- Table Head -->
+        <div class="col-12 bg-body-secondary text-dark py-2 border" style="font-size: 12px;">
+          <div class="row ms-3 fw-bold">
+            <div class="col-md-4 col-2">
+              <div class="row align-items-center">
+                <div class="col-2">#</div>
+                <div class="col-2">Logo</div>
+                <div class="col-8 text-start">Team</div>
+              </div>
+            </div>
+            <div class="col-md-2 col-1">P</div>
+            <div class="col-md-2 col-1">W</div>
+            <div class="col-md-2 col-1">D</div>
+            <div class="col-md-2 col-1">L</div>
+          </div>
+        </div>
+
+        <!-- Table Row -->
+        <div class="col-12 bg-body-secondary text-dark py-2 border" style="font-size: 12px;">
+          <div class="row ms-3 fw-bold">
+            <div class="col-4">
+              <div class="row align-items-center">
+                <div class="col-2">1</div>
+                <div class="col-2 d-flex justify-content-center">
+                  <img src="images/نادي النصر.png" alt="النصر" class="rounded-circle" style="width: 25px; height: 25px;">
+                </div>
+                <div class="col-8 text-start">Egy</div>
+              </div>
+            </div>
+            <div class="col-2">10</div>
+            <div class="col-2">2</div>
+            <div class="col-2">3</div>
+            <div class="col-2">0</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+<!-- Start Top 10 -->
+<div class="Top" id="">
+  <div class="containner">
+
+    <!-- Title -->
+    <div class="row rounded-4 rounded-bottom-0 shadow border-0 maincolor">
+      <div class="col-12 text-white fs-5 fw-bold py-3 text-center text-md-start">
+        Top goal scorers 2024/25
+      </div>
+    </div>
+
+    <!-- Head Table -->
+    <div class="row fw-bold mainor text-center py-2 ">
+      <div class="col-4">
+        <div class="row">
+          <div class="col-4">#</div>
+          <div class="col-8">Player</div>
+        </div>
+      </div>
+
+      <div class="col-2">
+        Country
+      </div>
+
+      <div class="col-3">
+        <div class="row justify-content-center">
+          <div class="col-4">Team</div>
+        </div>
+      </div>
+
+      <div class="col-3">
+        Goals (Penalty)
+      </div>
+    </div>
+
+    <!-- Result -->
+    <div class="row bg-body-secondary rounded-4 rounded-top-0 text-dark text-center border py-3 border-bottom border-black" id="Top10">
+      <div class="col-4">
+        <div class="row">
+          <div class="col-4">1</div>
+          <div class="col-8">Neymar</div>
+        </div>
+      </div>
+
+      <div class="col-2">
+        Brazil
+      </div>
+
+      <div class="col-3">
+        <div class="row justify-content-center align-items-center">
+          <div class="col-4">
+            <img src="images/نادي النصر.png" alt="" class="rounded-circle" style="width: 25px; height: 25px;">
+          </div>
+          <div class="col-8">
+            Barcelona
+          </div>
+        </div>
+      </div>
+
+      <div class="col-3">
+        10 (0)
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+<!-- Matches -->
+<div class="match" id="">
+  <div class="containner">
+
+    <!-- Header Table -->
+    <div class="row shadow-lg rounded-4 shadow border-0 bg-black mb-4">
+      <div class="col-12 text-white fs-5 fw-bold py-3 text-center text-md-start ms-2">
+        Matches
+      </div>
+    </div>
+
+    <!-- Date and Round -->
+    <div class="col-12 mb-5" id="tab">
+      <div class="row text-white text-center py-2 border mb-5">
+        <div class="col-md-2 col-4">Round 29 stage</div>
+        <div class="col-md-8 col-4"></div>
+        <div class="col-md-2 col-4">09/04/2025</div>
+      </div>
+    </div>
+
+    <!-- Matches Content -->
+    <div class="col-12" id="conten">
+      <!-- Match content will be inserted here -->
+    </div>
+
+  </div>
+</div>
+
+
+
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
